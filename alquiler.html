@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>AutoRent S.A.S. | Inicio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <img src="" alt="AutoluxuryRent">
+
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="vehiculos.html">Vehículos</a></li>
+        <li><a href="alquiler.html">Alquiler</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+  <section>
+  <h2>Formulario de Alquiler</h2>
+  <form>
+    <label>Nombre:
+      <input type="text" name="nombre" required>
+    </label>
+
+    <label>Correo electrónico:
+      <input type="email" name="correo" required>
+    </label>
+
+    <label> vehículo:
+      <select name="tipo">
+       <option value="Toyota corolla">Toyota corolla</option>
+        <option value="Kia Sportage">Kia Sportage</option>
+        <option value="Mazda 3">Mazda 3</option>
+        <option value="Mercedes clase C">Mercedes clase C</option>
+        <option value="Ford Raptor">Ford Raptor</option>
+        <option value="Dodge Durango">Dodge Durango</option>
+        <option value="Audi Q3">Audi Q3</option>
+        <option value="Toyota Tacoma">Toyota Tacoma</option>
+      </select>
+    </label>
+
+    <label>Fecha de alquiler:
+      <input type="date" name="fecha_inicio" required>
+    </label>
+
+    <label>Fecha de devolución:
+      <input type="date" name="fecha_fin" required>
+    </label>
+
+    <label>Comentarios:
+      <textarea name="comentarios"></textarea>
+    </label>
+
+    <button type="submit">Reservar</button>
+  </form>
+</section>
